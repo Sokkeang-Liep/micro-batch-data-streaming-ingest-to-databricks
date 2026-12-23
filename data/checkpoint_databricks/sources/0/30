@@ -1,0 +1,3 @@
+v1
+{"path":"file:///D:/Downloads/Python/Spark_Batch_Processing/data/stream_input/batch_1798029684_031.csv","timestamp":1798029777215,"batchId":30}
+{"path":"file:///D:/Downloads/Python/Spark_Batch_Processing/data/stream_input/batch_1798029684_032.csv","timestamp":1798029780220,"batchId":30}
